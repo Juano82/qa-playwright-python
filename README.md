@@ -31,7 +31,8 @@ qa-proyecto-ecommerce/
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Juano82/qa-playwright-python.git
+
    cd qa-playwright-python
    ```
 
